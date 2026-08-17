@@ -1,0 +1,8 @@
+{
+  "name": "Hedge Studio",
+  "description": "A dark glassmorphism fintech Web3 platform for hedging synthetic crypto assets without losing custody.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
